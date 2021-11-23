@@ -1,0 +1,3 @@
+SEO stands for **[search engine optimization](https://technicallyethical.blogspot.com/2021/10/what-is-seo-how-does-it-work.html)**, which is a digital marketing strategy that focuses on your website’s presence in search results on search engines like Google.
+
+Thus the answer for **[why is digital marketing important](https://technicallyethical.blogspot.com/2020/06/what-is-digital-marketing.html)**? is that by investing in digital marketing with the help of the aggregated, you will help your business to grow better in search engine search results.
